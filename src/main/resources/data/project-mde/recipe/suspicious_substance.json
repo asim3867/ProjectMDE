@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " _ ",
+        " _ ",
+        " _ "
+    ],
+    "key": {
+        "_": "project-mde:suspicious_substance"
+    },
+    "result": {
+        "id": "minecraft:oak_log",
+        "count": 5
+    }
+}
